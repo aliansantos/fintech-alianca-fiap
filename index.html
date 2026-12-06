@@ -53,6 +53,40 @@
 
       <!-- Filtros -->
       <section>
+        <form action="#" method="get">
+          <label for="busca">Buscar</label>
+          <input type="search" id="busca" name="busca" placeholder="Descrição ou valor" />
+
+          <label for="periodo">Período</label>
+          <select id="periodo" name="periodo">
+            <option value="2026-10">Outubro 2026</option>
+            <option value="2026-09">Setembro 2026</option>
+            <option value="2026-08">Agosto 2026</option>
+          </select>
+
+          <label for="tipo">Tipo</label>
+          <select id="tipo" name="tipo">
+            <option value="todos">Todos</option>
+            <option value="receita">Entradas</option>
+            <option value="despesa">Saídas</option>
+          </select>
+
+          <label for="categoria">Categoria</label>
+          <select id="categoria" name="categoria">
+            <option value="todas">Todas</option>
+            <option value="alimentacao">Alimentação</option>
+            <option value="transporte">Transporte</option>
+            <option value="moradia">Moradia</option>
+            <option value="saude">Saúde</option>
+            <option value="lazer">Lazer</option>
+            <option value="educacao">Educação</option>
+            <option value="compras">Compras</option>
+            <option value="trabalho">Trabalho</option>
+            <option value="outros">Outros</option>
+          </select>
+
+          <button type="reset">Limpar filtros</button>
+        </form>
       </section>
 
       <!-- Transações -->
