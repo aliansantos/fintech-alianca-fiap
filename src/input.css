@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* Fontes */
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+}
+
+@font-face {
+  font-family: "Iosevka Charon Mono";
+  src: url("../fonts/IosevkaCharonMono-Regular.ttf") format("truetype");
+}
+
+/* Fontes e paleta da Aliança */
+@theme {
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-iosevka: "Iosevka Charon Mono", monospace;
+
+  --color-barra-menu: #10261F;
+  --color-verde-dinheiro: #0E6B5C;
+  --color-receita: #1E7A46;
+  --color-despesa: #B42318;
+  --color-neutro: #13201C;
+  --color-texto-apoio: #5B6B65;
+  --color-texto-placeholder: #8A9893;
+  --color-texto-desabilitado: #B5C0BC;
+  --color-fundo-tela: #F4F6F3;
+  --color-fundo-card: #FFFFFF;
+  --color-fundo-chip: #EEF1EF;
+  --color-fundo-zebra: #FAFBFA;
+  --color-borda: #E1E6E3;
+  --color-borda-campo: #C9D1CC;
+  --color-linha-grade: #E6EBE8;
+}
+
+/* Receita e despesa */
+.receita {
+  color: var(--color-receita);
+}
+
+.despesa {
+  color: var(--color-despesa);
+}
